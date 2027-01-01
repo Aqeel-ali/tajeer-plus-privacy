@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تأجير بلص | نظام إدارة تأجير المعدات والآليات</title>
+  <meta name="description" content="تأجير بلص (Tajeer Plus) تطبيق احترافي لإدارة عقود تأجير المعدات والآليات الإنشائية، تتبّع الحركات، الفوترة الدقيقة، والطباعة القانونية والحرارية." />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon_192.png" />
+  <link rel="apple-touch-icon" href="assets/favicon_512.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      var t = localStorage.getItem("tajeer_site_theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="تأجير بلص - الصفحة الرئيسية">
+        <span class="brand-mark">
+          <img src="assets/logo_light.svg" alt="شعار تأجير بلص" class="logo-light" width="30" height="30" />
+          <img src="assets/logo_dark.svg" alt="شعار تأجير بلص" class="logo-dark" width="30" height="30" />
+        </span>
+        <span class="brand-meta">
+          <span>تأجير بلص</span>
+          <span class="brand-sub">Tajeer Plus</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
+        <a href="index.html" class="nav-link active">الرئيسية</a>
+        <a href="#features" class="nav-link">المميزات</a>
+        <a href="privacy.html" class="nav-link">سياسة الخصوصية</a>
+        <a href="terms.html" class="nav-link">شروط الاستخدام</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="تبديل المظهر">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">
+            <span class="pulse-dot"></span>
+            منصة عربية متكاملة لإدارة تأجير المعدات
+          </span>
+          <h1>
+            أدِر عقودك ومعداتك
+            <span class="gradient-text">بدقة محاسبية كاملة</span>
+            وبدون إنترنت
+          </h1>
+          <p class="hero-desc">
+            <strong>تأجير بلص (Tajeer Plus)</strong> يجمع بين سرعة الإدخال، دقة حساب الإيجار اليومي والساعي والجزئي، تتبّع الضمانات والمستمسكات، وطباعة العقود القانونية A4 والوصولات الحرارية 80/58mm — مع خصوصية تامة حيث تبقى بيانات مكتبك محفوظة محلياً على جهازك.
+          </p>
+          <div class="btn-group">
+            <a href="privacy.html" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              اطّلع على سياسة الخصوصية
+            </a>
+            <a href="https://wa.me/9647744476981" target="_blank" rel="noopener" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              تواصل معنا عبر واتساب
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="brand-showcase">
+            <div class="showcase-logo-wrap">
+              <img src="assets/logo_light.svg" alt="شعار تأجير بلص" class="logo-light" width="76" height="76" />
+              <img src="assets/logo_dark.svg" alt="شعار تأجير بلص" class="logo-dark" width="76" height="76" />
+            </div>
+            <h2 class="showcase-title">تأجير بلص</h2>
+            <span class="showcase-pkg">com.devaqeel.tajeer_plus</span>
+            <div class="showcase-stats">
+              <div class="stat-item">
+                <strong>Offline</strong>
+                <span>عمل بدون نت</span>
+              </div>
+              <div class="stat-item">
+                <strong>0 إعلان</strong>
+                <span>خصوصية كاملة</span>
+              </div>
+              <div class="stat-item">
+                <strong>A4 / 80mm</strong>
+                <span>طباعة احترافية</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>مصمّم لمكاتب وساحات التأجير في العالم العربي</h2>
+          <p>واجهات سهلة وسريعة باللغة العربية الكاملة، مع محرك محاسبي ومخزني يمنع أي تضارب أو خطأ في الحسابات.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>عرض بطاقات أو ورقة جدول</h3>
+            <p>اختر بين عرض البطاقات الحديثة أو عرض الورقة السريعة (Sheet View) لإدارة عشرات العقود اليومية بسلاسة.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/></svg>
+            </div>
+            <h3>محرك فوترة FIFO دقيق</h3>
+            <p>يدعم الإيجار اليومي، الساعي، الأسبوعي، الشهري، المقطوعية، الإرجاع الجزئي، استثناء الجمعة، وفترات التوقف والصيانة.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            </div>
+            <h3>عقود قانونية ووصولات فورية</h3>
+            <p>طباعة عقود A4 بشعار مكتبك وشروطك، وصولات قبض وحركة وتأمين، وكشوف حساب حرارية 80/58mm ومشاركة مباشرة عبر واتساب.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <h3>فصل الأمانات عن الإيرادات</h3>
+            <p>دفتر مالي غير قابل للحذف (Immutable Ledger) يفصل التأمينات النقدية المحتجزة عن الأرباح الفعلية بدقة محاسبية كاملة.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            </div>
+            <h3>تكيّف ذكي لـ 8 قطاعات</h3>
+            <p>قوالب جاهزة لمكاتب السقالات، الآليات الثقيلة، المولدات، الحفلات، التصوير، والأدوات مع تخصيص المصطلحات والميزات.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>خصوصية أولاً وحماية محلية</h3>
+            <p>تُحفظ عقودك وعملاؤك وصور المستمسكات على جهازك فقط. لا نبيع بياناتك ولا نعرض أي إعلانات أو أدوات تتبّع.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="trust-strip reveal">
+          <div class="trust-item">
+            <strong>تخزين محلي آمن</strong>
+            <span>قاعدة بيانات SQLite داخل جهازك تعمل حتى عند انقطاع الإنترنت.</span>
+          </div>
+          <div class="trust-item">
+            <strong>Google Sign-In شفاف</strong>
+            <span>نستخدم البريد والاسم فقط لإدارة حساب التفعيل والترخيص.</span>
+          </div>
+          <div class="trust-item">
+            <strong>بلا إعلانات أو تتبّع</strong>
+            <span>تمت إزالة صلاحية الإعلانات AD_ID بالكامل من التطبيق.</span>
+          </div>
+          <div class="trust-item">
+            <strong>دعم فني مباشر</strong>
+            <span>تواصل سريع عبر واتساب والبريد الإلكتروني لأي استفسار.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-links">
+        <a href="privacy.html">سياسة الخصوصية</a>
+        <a href="terms.html">شروط الاستخدام</a>
+        <a href="https://wa.me/9647744476981" target="_blank" rel="noopener">واتساب الدعم الفني</a>
+      </div>
+      <p class="copyright">© <span data-year>2027</span> تأجير بلص (Tajeer Plus). جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="العودة للأعلى">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

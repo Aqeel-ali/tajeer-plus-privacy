@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="petrolGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#074F52" />
+      <stop offset="100%" stop-color="#022628" />
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="220" ry="220" fill="url(#petrolGrad)" />
+  <g transform="translate(92.16,92.16) scale(0.8200)">
+    <path d="M 106.5,372 L 187.5,209 Q 199,188 223,188 L 599,188 L 599,386 Q 599,399 586,399 L 525.5,399 L 525.5,282 L 434,282 A 36.5,36.5 0 0,0 397.5,318.5 L 397.5,372 Z" fill="#FFFFFF" />
+    <path d="M 425,408 L 497.5,480.5 L 497.5,502.5 A 36.5,36.5 0 0,0 534,539 L 599,539 L 599,905 L 425,905 Z" fill="#FFFFFF" />
+    <path d="M 425,321 A 11,11 0 0,1 436,310 L 497.5,310 L 497.5,427 L 589.5,427 A 36.5,36.5 0 0,0 626,390.5 L 626,344.5 L 917,344.5 L 835,491 Q 823,512 799,512 L 527,512 L 425,410 Z" fill="#00D492" />
+    <path d="M 695,119 L 755,119 L 755,188 L 824,188 L 824,248 L 755,248 L 755,317 L 695,317 L 695,248 L 626,248 L 626,188 L 695,188 Z" fill="#00D492" />
+  </g>
+</svg>
